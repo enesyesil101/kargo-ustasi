@@ -1,0 +1,17 @@
+{
+  "name": "Kargo Ustası",
+  "short_name": "Kargo Ustası",
+  "description": "Konteynerleri doğru gemilere yerleştir!",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#1f6f9c",
+  "theme_color": "#1f6f9c",
+  "lang": "tr",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
